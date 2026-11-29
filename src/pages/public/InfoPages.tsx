@@ -1,4 +1,5 @@
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
+import { useSearchParams } from 'react-router-dom';
 import { HELP_FAQS } from '../../data/mockSeed';
 import {
   AlertMessage,
@@ -40,8 +41,17 @@ export function AboutPage() {
 }
 
 export function PublicHelpPage() {
-  const [query, setQuery] = useState('');
+  const [searchParams] = useSearchParams();
+  const initialQ = searchParams.get('q') || '';
+  const [query, setQuery] = useState(initialQ);
   const [selectedTopic, setSelectedTopic] = useState('All');
+
+  useEffect(() => {
+    const paramQ = searchParams.get('q');
+    if (paramQ !== null) {
+      setQuery(paramQ);
+    }
+  }, [searchParams]);
 
   const topics = ['All', ...Array.from(new Set(HELP_FAQS.map((f) => f.topic)))];
 

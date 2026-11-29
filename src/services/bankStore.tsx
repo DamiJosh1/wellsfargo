@@ -147,6 +147,9 @@ function loadInitialSession(): SessionUser | null {
     if (!raw) return null;
     const parsed = JSON.parse(raw) as SessionUser;
     if (parsed && (parsed.role === 'customer' || parsed.role === 'admin') && parsed.id) {
+      if (parsed.id === DEMO_USERS.customer.id) {
+        return DEMO_USERS.customer;
+      }
       return parsed;
     }
   } catch {
@@ -292,7 +295,7 @@ export function BankProvider({ children }: { children: React.ReactNode }) {
     phone,
     username,
   }) => {
-    const firstName = fullName.trim().split(/\s+/)[0] || 'Jordan';
+    const firstName = fullName.trim().split(/\s+/)[0] || 'Mikhail';
     const newCustomerId = 'CUST-1042';
     const created: SessionUser = {
       id: generateDemoRef('USR'),

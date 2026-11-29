@@ -24,7 +24,7 @@ export function ProfilePage() {
   const { sessionUser, updateProfileDemo } = useBankStore();
 
   const [editing, setEditing] = useState(false);
-  const [preferredName, setPreferredName] = useState(sessionUser?.firstName || 'Jordan');
+  const [preferredName, setPreferredName] = useState(sessionUser?.firstName || 'Mikhail');
   const [emailInput, setEmailInput] = useState('');
   const [phoneInput, setPhoneInput] = useState('');
   const [errors, setErrors] = useState<Record<string, string>>({});

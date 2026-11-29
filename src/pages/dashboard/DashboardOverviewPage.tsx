@@ -29,7 +29,7 @@ export default function DashboardOverviewPage() {
           Friday, November 20, 2026
         </div>
         <PageTitle
-          title={`Welcome back, ${sessionUser?.firstName || 'Jordan'}`}
+          title={`Welcome back, ${sessionUser?.firstName || 'Mikhail'}`}
           subtitle="Review your checking and savings balances and recent account activity."
         />
       </div>

@@ -233,7 +233,7 @@ export function ResetPasswordPage() {
     setErrors(next);
     if (Object.keys(next).length > 0) return;
 
-    resetDemoPasswordLocal('j.miller');
+    resetDemoPasswordLocal('Mikhail');
     setDone(true);
   };
 

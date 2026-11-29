@@ -60,7 +60,7 @@ export function AdminCustomersPage() {
               id="adm-cust-search"
               value={search}
               onChange={(e) => setSearch(e.target.value)}
-              placeholder="e.g. CUST-1042 or Jordan"
+              placeholder="e.g. CUST-1042 or Mikhail"
             />
           </FormField>
         </div>

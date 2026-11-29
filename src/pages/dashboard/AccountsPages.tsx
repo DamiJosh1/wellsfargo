@@ -3,6 +3,7 @@ import { Link, useNavigate, useParams } from 'react-router-dom';
 import { useBankStore } from '../../services/bankStore';
 import {
   AccountRow,
+  BalanceEyeButton,
   BalanceSummary,
   TransactionTable,
 } from '../../components/banking/BankingComponents';
@@ -62,7 +63,8 @@ export function AccountsListPage() {
 export function AccountDetailPage() {
   const { id } = useParams<{ id: string }>();
   const navigate = useNavigate();
-  const { accounts, transactions } = useBankStore();
+  const { accounts, transactions, balancesHidden, toggleBalancesHidden } =
+    useBankStore();
 
   const account = accounts.find((a) => a.id === id);
 
@@ -125,14 +127,21 @@ export function AccountDetailPage() {
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 pb-4 border-b border-[#D9D9D6]">
           <div>
             <div className="text-[12px] text-[#5F6368]">Available Balance</div>
-            <div className="text-[22px] font-semibold text-[#252525] tabular-nums mt-0.5">
-              {formatCurrency(account.availableBalance)}
+            <div className="flex items-center gap-1.5 mt-0.5">
+              <div className="text-[22px] font-semibold text-[#252525] tabular-nums">
+                {balancesHidden ? '$••••••' : formatCurrency(account.availableBalance)}
+              </div>
+              <BalanceEyeButton
+                hidden={balancesHidden}
+                onToggle={toggleBalancesHidden}
+                label={balancesHidden ? 'Show account balance' : 'Hide account balance'}
+              />
             </div>
           </div>
           <div>
             <div className="text-[12px] text-[#5F6368]">Current Balance</div>
             <div className="text-[18px] font-semibold text-[#252525] tabular-nums mt-0.5">
-              {formatCurrency(account.currentBalance)}
+              {balancesHidden ? '$••••••' : formatCurrency(account.currentBalance)}
             </div>
           </div>
           <div>

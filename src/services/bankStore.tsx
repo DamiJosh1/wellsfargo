@@ -70,6 +70,8 @@ interface BankContextValue {
   disputes: DisputeCase[];
   applications: DemoApplication[];
   auditLogs: AuditLogEntry[];
+  balancesHidden: boolean;
+  toggleBalancesHidden: () => void;
 
   signInDemo: (params: {
     username: string;
@@ -176,6 +178,11 @@ export function BankProvider({ children }: { children: React.ReactNode }) {
   const [disputes, setDisputes] = useState<DisputeCase[]>(SEED_DISPUTES);
   const [applications, setApplications] = useState<DemoApplication[]>(SEED_APPLICATIONS);
   const [auditLogs, setAuditLogs] = useState<AuditLogEntry[]>(SEED_AUDIT_LOGS);
+  const [balancesHidden, setBalancesHidden] = useState<boolean>(false);
+
+  const toggleBalancesHidden = () => {
+    setBalancesHidden((prev) => !prev);
+  };
 
   useEffect(() => {
     try {
@@ -584,6 +591,8 @@ export function BankProvider({ children }: { children: React.ReactNode }) {
         disputes,
         applications,
         auditLogs,
+        balancesHidden,
+        toggleBalancesHidden,
         signInDemo,
         signOutDemo,
         registerDemoUser,

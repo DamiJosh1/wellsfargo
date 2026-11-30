@@ -50,14 +50,14 @@ export function downloadDemoStatementPdf(params: {
   dateAvailable: string;
 }) {
   const lines = [
-    'DAMIJOSH BANK — ACCOUNT STATEMENT SUMMARY',
+    'WELLS FARGO BANK — ACCOUNT STATEMENT SUMMARY',
     '------------------------------------------------------------',
     `Document: ${params.documentName}`,
     `Account: ${params.accountLabel}`,
     `Statement Period: ${params.period}`,
     `Date Available: ${params.dateAvailable}`,
     '------------------------------------------------------------',
-    'Generated from DAMIJOSH BANK Online Banking.',
+    'Generated from WELLS FARGO BANK Online Banking.',
   ];
 
   const escapePdfText = (txt: string) =>

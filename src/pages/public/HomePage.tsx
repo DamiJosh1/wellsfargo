@@ -666,7 +666,7 @@ export default function HomePage() {
                 Need help? Track spending clearly
               </h2>
               <p className="text-[15px] text-white/90 mt-3 max-w-[460px] leading-relaxed">
-                DAMIJOSH Insights gives you a clear summary of your spending by category,
+                Wells Fargo Insights gives you a clear summary of your spending by category,
                 payee, and across accounts directly inside WELLS FARGO BANK Online Banking.
               </p>
               <div className="mt-6 flex flex-wrap gap-3">

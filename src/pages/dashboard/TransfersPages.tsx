@@ -244,7 +244,7 @@ export function InternalTransferPage() {
       />
       <PageTitle
         title="Internal Transfer"
-        subtitle="Move funds between your DAMIJOSH BANK checking and savings accounts."
+        subtitle="Move funds between your WELLS FARGO BANK checking and savings accounts."
       />
 
       <div className="bg-white border border-[#D9D9D6] rounded-[4px] p-6">
@@ -433,7 +433,7 @@ export function ExternalTransferPage() {
         />
         <PageTitle
           title="External Transfer"
-          subtitle="Send funds from your DAMIJOSH BANK account to a linked external recipient."
+          subtitle="Send funds from your WELLS FARGO BANK account to a linked external recipient."
         />
       </div>
 

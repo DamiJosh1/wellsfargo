@@ -334,7 +334,7 @@ export const SEED_CARDS: DemoCard[] = [
     id: 'CARD-102',
     customerId: 'CUST-1042',
     type: 'Credit Card',
-    nickname: 'DAMIJOSH Cash Back Card',
+    nickname: 'Wells Fargo Back Card',
     lastFour: '3089',
     expiryMonthYear: '04/28',
     status: 'Active',
@@ -432,18 +432,18 @@ export const SEED_MESSAGES: SupportMessage[] = [
   {
     id: 'MSG-01',
     subject: 'September Statement Available',
-    from: 'DAMIJOSH BANK Statements',
+    from: 'Wells Fargo Statements',
     date: '2026-10-02',
     unread: true,
     body: 'Your September 2026 statement for Everyday Checking (•••••423) is now available to review in the Statements & Documents section.',
   },
   {
     id: 'MSG-02',
-    subject: 'Welcome to DAMIJOSH BANK Online Banking',
-    from: 'DAMIJOSH BANK Support',
+    subject: 'Welcome to Wells Fargo Bank Online Banking',
+    from: 'Wells Fargo Support',
     date: '2026-10-15',
     unread: false,
-    body: 'Thank you for using DAMIJOSH BANK Online Banking. You can review account balances, filter transaction history, download statements, and manage your card and alert preferences.',
+    body: 'Thank you for using Wells Fargo Bank Online Banking. You can review account balances, filter transaction history, download statements, and manage your card and alert preferences.',
   },
 ];
 

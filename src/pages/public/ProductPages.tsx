@@ -79,7 +79,7 @@ export function PersonalPage() {
   return (
     <ProductPageTemplate
       title="Personal Banking"
-      intro="Explore DAMIJOSH BANK personal banking categories for everyday deposits, cards, and lending."
+      intro="Explore Wells Fargo Bank personal banking categories for everyday deposits, cards, and lending."
       anchors={[
         { id: 'overview-checking', label: 'Checking' },
         { id: 'overview-savings', label: 'Savings' },
@@ -148,7 +148,7 @@ export function CheckingPage() {
   return (
     <ProductPageTemplate
       title="Checking Accounts"
-      intro="Compare DAMIJOSH BANK checking options designed for everyday retail banking."
+      intro="Compare Wells Fargo Bank checking options designed for everyday retail banking."
       items={[
         {
           id: 'everyday-checking',
@@ -185,7 +185,7 @@ export function SavingsPage() {
   return (
     <ProductPageTemplate
       title="Savings Accounts"
-      intro="Review savings account options available within DAMIJOSH BANK Online Banking."
+      intro="Review savings account options available within Wells Fargo Bank Online Banking."
       items={[
         {
           id: 'primary-reserve',
@@ -222,11 +222,11 @@ export function CreditCardsPage() {
   return (
     <ProductPageTemplate
       title="Credit Cards"
-      intro="Explore DAMIJOSH BANK card options and online card management features."
+      intro="Explore Wells Fargo Bank card options and online card management features."
       items={[
         {
           id: 'cash-back-card',
-          name: 'DAMIJOSH Cash Back Card',
+          name: 'Wells Fargo Cash Back Card',
           description:
             'Everyday credit card managed online with masked card details and lock controls.',
           features: [
@@ -239,7 +239,7 @@ export function CreditCardsPage() {
         },
         {
           id: 'everyday-card',
-          name: 'DAMIJOSH Everyday Card',
+          name: 'WELLS FARGO Everyday Card',
           description:
             'Straightforward card option with online activity monitoring and dispute support.',
           features: [
@@ -259,7 +259,7 @@ export function LoansPage() {
   return (
     <ProductPageTemplate
       title="Loans"
-      intro="Read general information about DAMIJOSH BANK lending categories."
+      intro="Read general information about Wells Fargo Bank  lending categories."
       items={[
         {
           id: 'home-lending',

@@ -6,7 +6,7 @@ import { useBankStore } from '../../services/bankStore';
 export type HeaderVariant = 'public' | 'auth' | 'banking' | 'admin';
 
 export function DamijoshWordmark({
-  label = 'Wells Fargo Bank | Finance',
+  label = 'WELLS FARGO BANK | Finance',
   to = '/',
 }: {
   label?: string;
@@ -54,7 +54,7 @@ export function AppHeader({
       : '/';
 
   const wordmarkLabel =
-    variant === 'admin' ? 'Wells Fargo Bank — ADMIN' : 'Wells Fargo';
+    variant === 'admin' ? 'Wells Fargo Bank — ADMIN' : 'WELLS FARGO';
 
   return (
     <header className="bg-[#D71E28] text-white border-b-[4px] border-[#FFCD41] relative z-20">

@@ -21,11 +21,11 @@ import {
 export const DEMO_USERS: Record<string, SessionUser> = {
   customer: {
     id: 'usr-cust-01',
-    username: 'Mikhail',
+    username: 'Doctormike0001111@gmail.com',
     displayName: 'Mikhail',
     firstName: 'Mikhail',
     role: 'customer',
-    maskedEmail: 'mi***@example.test',
+    maskedEmail: 'do***@gmail.com',
     maskedPhone: '(***) ***-4821',
     customerId: 'CUST-1042',
   },

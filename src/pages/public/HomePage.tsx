@@ -451,7 +451,7 @@ export default function HomePage() {
 
             <div className="md:col-span-6 flex flex-col items-center md:items-end md:pr-8">
               <div className="text-[13px] font-semibold tracking-wide text-[#1B2230] mb-3">
-                <span className="font-serif font-bold">DAMIJOSH BANK</span>{' '}
+                <span className="font-serif font-bold">WELLS FARGO BANK</span>{' '}
                 <span className="text-[#4B5565] font-normal">|</span> Travel Key
               </div>
               <div className="w-[210px] h-[132px] rounded-[12px] bg-[#1B224B] text-white p-5 shadow-[0_14px_30px_rgba(0,0,0,0.28)] flex flex-col justify-between border border-white/15">

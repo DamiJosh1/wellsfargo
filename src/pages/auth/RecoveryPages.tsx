@@ -241,7 +241,7 @@ export function ResetPasswordPage() {
     <div className="w-full max-w-[400px] bg-white border border-[#D9D9D6] rounded-[4px] p-6">
       <h1 className="text-[22px] font-semibold text-[#252525]">Reset Password</h1>
       <p className="text-[13px] text-[#5F6368] mt-1">
-        Create a new password for your DAMIJOSH BANK online profile.
+        Create a new password for your WELLS FARGO BANK online profile.
       </p>
 
       {done ? (

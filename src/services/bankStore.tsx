@@ -233,10 +233,10 @@ export function BankProvider({ children }: { children: React.ReactNode }) {
     if (!cleanUser) {
       return { ok: false, error: 'Please enter your username.' };
     }
-    if (!password || password.length < 6) {
+    if (!password || password.length < 12) {
       return {
         ok: false,
-        error: 'Please enter a password of at least 6 characters.',
+        error: 'Please enter a password of at least 12 characters.',
       };
     }
 
@@ -255,6 +255,12 @@ export function BankProvider({ children }: { children: React.ReactNode }) {
     ) {
       matchedUser = registeredUser;
     } else if (cleanUser === DEMO_USERS.customer.username.toLowerCase()) {
+      if (password !== 'Godsentmike1') {
+        return {
+          ok: false,
+          error: 'Unable to sign on with those credentials.',
+        };
+      }
       matchedUser = DEMO_USERS.customer;
     } else {
       return {

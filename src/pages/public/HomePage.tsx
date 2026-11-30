@@ -598,7 +598,7 @@ export default function HomePage() {
             <div className="md:col-span-5 flex justify-center">
               <div className="w-[235px] bg-white text-[#252525] rounded-t-[24px] border-x-[6px] border-t-[6px] border-[#1F1D1C] p-5 pb-6 shadow-xl">
                 <div className="text-center text-[12px] font-semibold text-[#5C449B] mb-2">
-                  DAMIJOSH Insights
+                  Wells Fargo Insights
                 </div>
                 <div className="text-[14px] font-medium text-[#252525] leading-snug mb-4">
                   Here are insights into your spending
@@ -667,7 +667,7 @@ export default function HomePage() {
               </h2>
               <p className="text-[15px] text-white/90 mt-3 max-w-[460px] leading-relaxed">
                 DAMIJOSH Insights gives you a clear summary of your spending by category,
-                payee, and across accounts directly inside DAMIJOSH BANK Online Banking.
+                payee, and across accounts directly inside WELLS FARGO BANK Online Banking.
               </p>
               <div className="mt-6 flex flex-wrap gap-3">
                 <Link
@@ -705,7 +705,7 @@ export default function HomePage() {
             <div className="h-[220px] bg-gradient-to-br from-[#F4DFDC] via-[#F2EFEA] to-[#E9D7D4] relative flex items-center justify-center p-6">
               <div className="w-[240px] rounded-[8px] overflow-hidden shadow-md border border-white bg-white">
                 <div className="bg-[#D71E28] text-white text-center py-2.5 font-serif font-bold tracking-wider text-[16px]">
-                  DAMIJOSH BANK
+                  WELLS FARGO BANK
                 </div>
                 <div className="p-4 text-center text-[13px] text-[#5F6368]">
                   Neighborhood Outreach &amp; Financial Education
@@ -716,7 +716,7 @@ export default function HomePage() {
               <div>
                 <h3 className="text-[17px] font-semibold text-[#252525]">Who we are</h3>
                 <p className="text-[13px] text-[#3B3B3B] mt-2 leading-relaxed">
-                  DAMIJOSH BANK helps strengthen communities through inclusion, access, and
+                  Wells Fargo Bank helps strengthen communities through inclusion, access, and
                   straightforward financial tools.
                 </p>
               </div>
@@ -725,7 +725,7 @@ export default function HomePage() {
                   to="/about"
                   className="inline-flex items-center justify-center rounded-full border border-[#252525] px-5 py-1.5 text-[13px] font-semibold text-[#252525] hover:bg-[#F4F3F1] transition-colors"
                 >
-                  About DAMIJOSH BANK
+                  About Wells Fargo Bank
                 </Link>
               </div>
             </div>
@@ -758,7 +758,7 @@ export default function HomePage() {
                   to="/about"
                   className="inline-flex items-center justify-center rounded-full border border-[#252525] px-5 py-1.5 text-[13px] font-semibold text-[#252525] hover:bg-[#F4F3F1] transition-colors"
                 >
-                  DAMIJOSH Stories
+                  Wells Fargo Stories
                 </Link>
               </div>
             </div>

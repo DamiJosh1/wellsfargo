@@ -1,6 +1,6 @@
 {
-  "name": "DAMIJOSH BANK",
-  "description": "DAMIJOSH BANK online banking experience for account management, transactions, cards, statements, and administration.",
+  "name": "WELLS FARGO",
+  "description": "WELLS FARGO online banking experience for account management, transactions, cards, statements, and administration.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }

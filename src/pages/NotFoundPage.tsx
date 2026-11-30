@@ -11,7 +11,7 @@ export default function NotFoundPage() {
         <div className="bg-white border border-[#D9D9D6] rounded-[4px] p-6 max-w-[560px]">
           <div className="text-[12px] font-semibold text-[#B21F2D]">404 — PAGE NOT FOUND</div>
           <h1 className="text-[22px] font-semibold text-[#252525] mt-1">
-            We could not find that DAMIJOSH BANK page
+            We could not find that Wells Fargo Bank page
           </h1>
           <p className="text-[14px] text-[#5F6368] mt-2">
             The route you requested does not exist or may have moved. Use the links below to return
@@ -21,7 +21,7 @@ export default function NotFoundPage() {
             <Link to="/">
               <PrimaryButton>Back to Home</PrimaryButton>
             </Link>
-            <Link to="/help">
+            <Link to="/help"
               <SecondaryButton>Help Center</SecondaryButton>
             </Link>
           </div>

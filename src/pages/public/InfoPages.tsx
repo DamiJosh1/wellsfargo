@@ -20,7 +20,7 @@ export function AboutPage() {
   return (
     <div>
       <PageTitle
-        title="About DAMIJOSH BANK"
+        title="About WELLS FARGO BANK"
         subtitle="Traditional retail banking interface focused on clarity, utility, and straightforward account tools."
       />
       <div className="bg-white border border-[#D9D9D6] rounded-[4px] p-6 space-y-4 max-w-[820px]">
@@ -70,7 +70,7 @@ export function PublicHelpPage() {
     <div>
       <PageTitle
         title="Help Center"
-        subtitle="Search common questions about DAMIJOSH BANK Online Banking."
+        subtitle="Search common questions about WELLS FARGO BANK Online Banking."
       />
 
       <div className="bg-white border border-[#D9D9D6] rounded-[4px] p-5 mb-5">
@@ -155,7 +155,7 @@ export function ContactPage() {
   return (
     <div>
       <PageTitle
-        title="Contact DAMIJOSH BANK"
+        title="Contact WELLS FARGO BANK"
         subtitle="Send an online inquiry or review customer service hours."
       />
 
@@ -250,7 +250,7 @@ export function SecurityPage() {
     <div>
       <PageTitle
         title="Security Practices"
-        subtitle="Guidance for keeping your DAMIJOSH BANK sign-on and account information protected."
+        subtitle="Guidance for keeping your WELLS FARGO BANK sign-on and account information protected."
       />
       <div className="bg-white border border-[#D9D9D6] rounded-[4px] p-6 space-y-4 max-w-[820px] text-[14px]">
         <h2 className="text-[16px] font-semibold text-[#252525]">Account Protection Guidelines</h2>
@@ -270,7 +270,7 @@ export function PrivacyPage() {
     <div>
       <PageTitle
         title="Privacy Notice"
-        subtitle="How DAMIJOSH BANK handles session and profile information."
+        subtitle="How WELLS FARGO BANK handles session and profile information."
       />
       <div className="bg-white border border-[#D9D9D6] rounded-[4px] p-6 space-y-3 max-w-[820px] text-[14px] text-[#5F6368]">
         <p>
@@ -291,7 +291,7 @@ export function TermsPage() {
     <div>
       <PageTitle
         title="Terms of Use"
-        subtitle="General terms governing access to DAMIJOSH BANK Online Banking."
+        subtitle="General terms governing access to WELLS FARGO BANK Online Banking."
       />
       <div className="bg-white border border-[#D9D9D6] rounded-[4px] p-6 space-y-3 max-w-[820px] text-[14px] text-[#5F6368]">
         <p>

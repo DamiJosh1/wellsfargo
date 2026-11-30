@@ -21,7 +21,7 @@ export default function NotFoundPage() {
             <Link to="/">
               <PrimaryButton>Back to Home</PrimaryButton>
             </Link>
-            <Link to="/help"
+            <Link to="/help">
               <SecondaryButton>Help Center</SecondaryButton>
             </Link>
           </div>

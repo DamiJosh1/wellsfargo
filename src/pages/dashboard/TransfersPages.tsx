@@ -51,7 +51,7 @@ export function TransferCenterPage() {
               Between my accounts
             </h2>
             <p className="text-[14px] text-[#5F6368] mt-0.5">
-              Transfer funds between your DAMIJOSH BANK checking and savings accounts.
+              Transfer funds between your Wells Fargo Bank checking and savings accounts.
             </p>
           </div>
           <Link to="/dashboard/transfers/internal" className="shrink-0">
@@ -59,7 +59,7 @@ export function TransferCenterPage() {
           </Link>
         </div>
 
-        <div className="p-5 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+        <div className="p-5 flex flex-col sm:flex-row sm:it ems-center sm:justify-between gap-4">
           <div>
             <h2 className="text-[16px] font-semibold text-[#252525]">
               External transfer

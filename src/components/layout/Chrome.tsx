@@ -6,7 +6,7 @@ import { useBankStore } from '../../services/bankStore';
 export type HeaderVariant = 'public' | 'auth' | 'banking' | 'admin';
 
 export function DamijoshWordmark({
-  label = 'DAMIJOSH BANK',
+  label = 'WELLS FARGO',
   to = '/',
 }: {
   label?: string;
@@ -223,7 +223,7 @@ const PUBLIC_SEGMENT_TABS = [
   { label: 'Credit Cards', to: '/credit-cards', matchPaths: [] },
   { label: 'Loans & Lending', to: '/loans', matchPaths: [] },
   { label: 'Security', to: '/security', matchPaths: ['/security'] },
-  { label: 'About DAMIJOSH BANK', to: '/about', matchPaths: ['/about', '/contact'] },
+  { label: 'About WELLS FARGO', to: '/about', matchPaths: ['/about', '/contact'] },
 ];
 
 const PUBLIC_NAV_ITEMS = [
@@ -318,7 +318,7 @@ export function PublicNav({
               onClick={onCloseMobile}
               className="py-2.5 text-[15px] text-[#252525]"
             >
-              About DAMIJOSH BANK
+              About WELLS FARGO 
             </Link>
             <Link
               to="/contact"
@@ -612,8 +612,8 @@ export function AppFooter({ compact = false }: { compact?: boolean }) {
         )}
 
         <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 text-[12px] text-[#5F6368]">
-          <div>© 2026 DAMIJOSH BANK. All rights reserved.</div>
-          <div>DAMIJOSH BANK Online Banking</div>
+          <div>© 2026 WELLS FARGO. All rights reserved.</div>
+          <div>WELLS FARGO Online Banking</div>
         </div>
       </div>
     </footer>
@@ -622,7 +622,7 @@ export function AppFooter({ compact = false }: { compact?: boolean }) {
 
 export function AuthFooter() {
   const row1 = [
-    { label: 'About DAMIJOSH BANK', to: '/about' },
+    { label: 'About Wells Fargo', to: '/about' },
     { label: 'Online Access Agreement', to: '/terms' },
     { label: 'Privacy, Cookies, Security & Legal', to: '/privacy' },
     { label: 'Security Practices', to: '/security' },
@@ -666,7 +666,7 @@ export function AuthFooter() {
         </div>
 
         <div className="mt-4 text-[11px] text-[#5F6368]">
-          © 2026 DAMIJOSH BANK. All rights reserved.
+          © 2026 Wells Fargo. All rights reserved.
         </div>
       </div>
     </footer>
@@ -680,7 +680,7 @@ export function PublicFooter() {
     { label: 'General Terms of Use', to: '/terms' },
     { label: 'Online Access Agreement', to: '/terms' },
     { label: 'Help Center', to: '/help' },
-    { label: 'About DAMIJOSH BANK', to: '/about' },
+    { label: 'About Wells Fargo', to: '/about' },
     { label: 'Contact Us', to: '/contact' },
   ];
 
@@ -724,7 +724,7 @@ export function PublicFooter() {
             Important Account &amp; Product Information:
           </div>
           <ul className="list-disc pl-5 space-y-1.5 text-[13px] font-semibold text-[#252525]">
-            <li>Online banking access is subject to DAMIJOSH BANK account agreements</li>
+            <li>Online banking access is subject to Wells Fargo account agreements</li>
             <li>Investment and insurance products are subject to market risk</li>
             <li>Protect your sign-on credentials and review account notifications regularly</li>
           </ul>
@@ -733,10 +733,10 @@ export function PublicFooter() {
         <div className="mt-5 space-y-2 text-[11px] text-[#5F6368] leading-relaxed max-w-[880px]">
           <p>
             Online banking services, deposit account summaries, card controls, and statement
-            documents are provided by DAMIJOSH BANK.
+            documents are provided by Wells Fargo.
           </p>
           <p className="pt-2 text-[#3B3B3B]">
-            © 2026 DAMIJOSH BANK. All rights reserved.
+            © 2026 Wells Fargo. All rights reserved.
           </p>
         </div>
       </div>

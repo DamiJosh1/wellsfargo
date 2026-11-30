@@ -172,7 +172,7 @@ export default function App() {
         <Suspense
           fallback={
             <div className="max-w-[1200px] mx-auto px-4 md:px-6 py-8">
-              <LoadingState label="Loading DAMIJOSH BANK page..." />
+              <LoadingState label="Loading WELLS FARGO page..." />
             </div>
           }
         >

@@ -244,13 +244,13 @@ export default function LoginPage() {
             Investment and Account Information:
           </h2>
           <ul className="list-disc pl-5 space-y-2 text-[14px] font-semibold text-[#252525]">
-            <li>Online banking access is subject to DAMIJOSH BANK account terms</li>
+            <li>Online banking access is subject to Wells Fargo Bank account terms</li>
             <li>Investment and insurance products are subject to market risk</li>
             <li>Never share your username, password, or one-time passcodes</li>
           </ul>
         </div>
         <p className="mt-4 text-[13px] text-[#252525]">
-          Online banking services provided by DAMIJOSH BANK.
+          Online banking services provided by Wells Fargo Bank.
         </p>
       </div>
     </div>

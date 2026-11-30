@@ -144,7 +144,7 @@ export function AdminSettingsPage() {
         />
         <PageTitle
           title="Admin Settings"
-          subtitle="Environment controls for the DAMIJOSH BANK workspace."
+          subtitle="Environment controls for the WELLS FARGO BANK workspace."
         />
       </div>
 
@@ -160,7 +160,7 @@ export function AdminSettingsPage() {
           <div>
             <div className="text-[12px] text-[#5F6368]">Environment</div>
             <div className="text-[15px] font-semibold text-[#252525] mt-0.5">
-              DAMIJOSH BANK Online Banking
+              WELLS FARGO BANK Online Banking
             </div>
           </div>
         </div>

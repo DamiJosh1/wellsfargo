@@ -206,7 +206,7 @@ export function AdminLayout() {
             </h1>
             <p className="text-[14px] text-[#252525] mt-2">
               Your current session is signed in with a customer role, which cannot access the
-              DAMIJOSH BANK Admin workspace.
+              Wells Fargo Admin workspace.
             </p>
             <div className="flex flex-wrap gap-3 mt-5">
               <Link to="/dashboard">

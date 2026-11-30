@@ -25,7 +25,7 @@ export function AboutPage() {
       />
       <div className="bg-white border border-[#D9D9D6] rounded-[4px] p-6 space-y-4 max-w-[820px]">
         <p className="text-[14px] text-[#252525]">
-          DAMIJOSH BANK provides practical online banking tools for reviewing deposit accounts,
+          WELLS FARGO BANK provides practical online banking tools for reviewing deposit accounts,
           inspecting transaction ledgers, managing card settings, and accessing account statements.
         </p>
         <div className="pt-4 border-t border-[#D9D9D6]">
@@ -274,7 +274,7 @@ export function PrivacyPage() {
       />
       <div className="bg-white border border-[#D9D9D6] rounded-[4px] p-6 space-y-3 max-w-[820px] text-[14px] text-[#5F6368]">
         <p>
-          DAMIJOSH BANK masks sensitive contact information such as email addresses and phone
+          Wells Fargo Bank masks sensitive contact information such as email addresses and phone
           numbers across profile and administrative views.
         </p>
         <p>
@@ -295,7 +295,7 @@ export function TermsPage() {
       />
       <div className="bg-white border border-[#D9D9D6] rounded-[4px] p-6 space-y-3 max-w-[820px] text-[14px] text-[#5F6368]">
         <p>
-          Use of DAMIJOSH BANK Online Banking is subject to standard account access terms,
+          Use of WELLS FARGO BANK Online Banking is subject to standard account access terms,
           password confidentiality rules, and session security controls.
         </p>
         <p>

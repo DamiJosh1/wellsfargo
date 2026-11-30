@@ -6,7 +6,7 @@ import { useBankStore } from '../../services/bankStore';
 export type HeaderVariant = 'public' | 'auth' | 'banking' | 'admin';
 
 export function DamijoshWordmark({
-  label = 'WELLS FARGO',
+  label = 'Wells Fargo Bank | Finance',
   to = '/',
 }: {
   label?: string;
@@ -54,7 +54,7 @@ export function AppHeader({
       : '/';
 
   const wordmarkLabel =
-    variant === 'admin' ? 'DAMIJOSH BANK — ADMIN' : 'DAMIJOSH BANK';
+    variant === 'admin' ? 'Wells Fargo Bank — ADMIN' : 'Wells Fargo';
 
   return (
     <header className="bg-[#D71E28] text-white border-b-[4px] border-[#FFCD41] relative z-20">
@@ -223,7 +223,7 @@ const PUBLIC_SEGMENT_TABS = [
   { label: 'Credit Cards', to: '/credit-cards', matchPaths: [] },
   { label: 'Loans & Lending', to: '/loans', matchPaths: [] },
   { label: 'Security', to: '/security', matchPaths: ['/security'] },
-  { label: 'About WELLS FARGO', to: '/about', matchPaths: ['/about', '/contact'] },
+  { label: 'About', to: '/about', matchPaths: ['/about', '/contact'] },
 ];
 
 const PUBLIC_NAV_ITEMS = [
@@ -318,7 +318,7 @@ export function PublicNav({
               onClick={onCloseMobile}
               className="py-2.5 text-[15px] text-[#252525]"
             >
-              About WELLS FARGO 
+              About 
             </Link>
             <Link
               to="/contact"
@@ -570,7 +570,7 @@ export function AppFooter({ compact = false }: { compact?: boolean }) {
         {!compact && (
           <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-4 pb-5 mb-4 border-b border-[#D9D9D6] text-[13px]">
             <div>
-              <div className="font-semibold text-[#252525] mb-1.5">About DAMIJOSH BANK</div>
+              <div className="font-semibold text-[#252525] mb-1.5">About Wells Fargo</div>
               <Link to="/about" className="text-[#5F6368] hover:text-[#B21F2D] hover:underline block py-0.5">
                 About Us
               </Link>
@@ -612,8 +612,8 @@ export function AppFooter({ compact = false }: { compact?: boolean }) {
         )}
 
         <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 text-[12px] text-[#5F6368]">
-          <div>© 2026 WELLS FARGO. All rights reserved.</div>
-          <div>WELLS FARGO Online Banking</div>
+          <div>© 2026 Wells Fargo. All rights reserved.</div>
+          <div>Wells Fargo Online Banking</div>
         </div>
       </div>
     </footer>

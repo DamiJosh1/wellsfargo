@@ -38,7 +38,7 @@ function CardVisualFront({
       {/* Top header */}
       <div className="relative z-10 flex items-center justify-between">
         <span className="font-serif font-bold tracking-[0.06em] text-[14px] sm:text-[15px]">
-          DAMIJOSH BANK
+          WELLS FARGO BANK
         </span>
         <span className="text-[11px] uppercase tracking-wider text-white/85 font-semibold">
           {card.type}
@@ -96,7 +96,7 @@ function CardVisualBack({
       {/* Top Issuer Line & Magnetic Stripe */}
       <div>
         <div className="px-4 pt-2.5 pb-1.5 flex items-center justify-between text-[9px] tracking-wider text-white/75 uppercase">
-          <span>DAMIJOSH BANK</span>
+          <span>Wells Fargo Bank</span>
           <span>{card.id}</span>
         </div>
         <div className="w-full h-9 bg-[#161616]" />
@@ -132,7 +132,7 @@ function CardVisualBack({
       {/* Bottom Service Info */}
       <div className="px-5 pb-3.5 flex items-end justify-between text-[10px] text-white/80">
         <div>
-          <div>DAMIJOSH BANK Card Support</div>
+          <div>Wells Fargo Card Support</div>
           <div className="text-white/65">Online Help Center &amp; Card Controls</div>
         </div>
         <div className="font-serif font-bold text-[11px] tracking-wider text-white/90">
